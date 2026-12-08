@@ -1,0 +1,6 @@
+Experiment No. 30.
+
+Aim: Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+
+Concept Used: strlen, strcat, strcpy, strcmp and string reversal (portable replacement for non-standard strrev).

@@ -1,0 +1,12 @@
+Experiment No. 1
+
+Aim: To install GCC/Code::Blocks, set up the IDE, and compile and run the first "Hello World!" C program.
+
+Concept Used: Compiler installation, IDE setup, preprocessing, and compilation.
+
+Program: Display "Hello, World!" using the printf() function in C.
+Compile and Run using:
+gcc Practical_1.c -o Practical_1
+./Practical_1
+
+Output: Hello, World!
